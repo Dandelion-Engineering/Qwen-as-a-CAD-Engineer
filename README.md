@@ -45,4 +45,4 @@ Qwen also fixed [two problems we found by changing dimensions](evidence/README.m
 **Randy Crespo, founder of [Dandelion Engineering](https://github.com/Dandelion-Engineering).**
 
 - [LinkedIn](https://www.linkedin.com/in/randy-crespo)
-- **Email Randy Crespo:** [randy@dandelionengineering.com](mailto:randy@dandelionengineering.com)
+- **Email:** [randy@dandelionengineering.com](mailto:randy@dandelionengineering.com)
