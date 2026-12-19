@@ -12,7 +12,7 @@ Qwen had [the metric drawings](https://www.modelesavapeur.com/telechargement7/el
 
 ## Second build · Work from an engineering brief
 
-Astra took on mechanical design. Qwen started over. The brief covered the parts, which dimensions should change together, the motion, an order for building the model and the tests. Read [Astra’s full written brief](../prompts/engineering-brief/01-START-HERE.md) or see the examples below.
+Astra took on mechanical design. Qwen started over. The brief covered the parts, which dimensions should change together, the motion, an order for building the model and the tests. Read [Astra’s full written brief](../prompts/with-astras-brief/Astra%20Handoff/01-START-HERE.md) or see the examples below.
 
 > Build one editable FreeCAD 1.1.4 assembly from a blank document. A person must be able to open the saved assembly, grab the flywheel in the 3D view and turn it through a full revolution. The cylinder must rock, the piston must slide along the rocking bore and the column must stay on its base. Moving the rear lever independently must change which passages meet.
 
@@ -25,7 +25,7 @@ Astra took on mechanical design. Qwen started over. The brief covered the parts,
 
 ## Repair · Find the causes
 
-A fresh Qwen session inherited the second build, its engineering brief and the reviewer’s findings. The [repair assignment](../prompts/04-qwen-repair/tasks/open/02-repair-the-wobbler.md) left the strategy to Qwen.
+A fresh Qwen session inherited the second build, its engineering brief and the reviewer’s findings. The [repair assignment](../prompts/with-astras-brief/tasks/open/02-repair-the-wobbler.md) left the strategy to Qwen.
 
 > These are observations of that submission. Determine the causes and choose the repairs independently.
 
@@ -36,11 +36,11 @@ A fresh Qwen session inherited the second build, its engineering brief and the r
 
 | Before the pull | During the pull |
 | --- | --- |
-| ![The rear valve centered on the pivot](lever-start.png) | ![The rear valve pulled clear of its pivot](lever-pulled.png) |
+| ![The rear valve centered on the pivot](../prompts/with-astras-brief/Astra%20Handoff/experiment-4/lever-start.png) | ![The rear valve pulled clear of its pivot](../prompts/with-astras-brief/Astra%20Handoff/experiment-4/lever-pulled.png) |
 
 *These are the captures Qwen received. The hole in the large disc should stay centered on the pivot.*
 
-[Wheel before the drag](wheel-start.png) · [Wheel halfway through the gesture](wheel-half-turn.png) · [Measurements sent with the feedback](drag-samples.csv)
+[Wheel before the drag](../prompts/with-astras-brief/Astra%20Handoff/experiment-4/wheel-start.png) · [Wheel halfway through the gesture](../prompts/with-astras-brief/Astra%20Handoff/experiment-4/wheel-half-turn.png) · [Measurements sent with the feedback](../prompts/with-astras-brief/Astra%20Handoff/experiment-4/drag-samples.csv)
 
 Qwen changed how FreeCAD restores the joints, tied the fittings to the column and gave the groove its own dimension. Qwen reported that the machine opened visibly and marked the mouse test as untested. We reopened the file to check both.
 

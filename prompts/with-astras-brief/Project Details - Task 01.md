@@ -4,7 +4,7 @@ Build an editable FreeCAD model of the Vertical Reversing Wobbler from a clean s
 
 ## Inputs
 
-Read the engineering package Randy supplies in [Astra Handoff](../engineering-brief/01-START-HERE.md), at the project root. Use that package as the source for the build. If the folder is empty or the package is missing a decision that affects the geometry, joints, or functional behavior, record the specific blocker instead of guessing or seeking a solution elsewhere.
+Read the engineering package Randy supplies in [Astra Handoff](Astra%20Handoff/01-START-HERE.md), at the project root. Use that package as the source for the build. If the folder is empty or the package is missing a decision that affects the geometry, joints, or functional behavior, record the specific blocker instead of guessing or seeking a solution elsewhere.
 
 Create the model from a blank FreeCAD document. Use Astra's handoff as the source for the design. You may use the web as needed for FreeCAD documentation and implementation help. Do not seek or use ready-made models or project-specific build scripts from outside this workspace. Do not browse other folders on this computer; use the FreeCAD installation listed below. Do not delegate the task or ask another model to implement it. Keep the handoff files unchanged and all new project files in this workspace.
 

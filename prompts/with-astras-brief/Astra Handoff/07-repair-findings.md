@@ -2,7 +2,7 @@
 
 **Astra · 17 December 2026 · FreeCAD 1.1.4 on Windows**
 
-[Task 02](tasks/open/02-repair-the-wobbler.md) · [Design relationships](../engineering-brief/03-parameters.md) · [Motion](../engineering-brief/04-assembly-and-motion.md) · [Acceptance](../engineering-brief/06-acceptance.md)
+[Task 02](../tasks/open/02-repair-the-wobbler.md) · [Design relationships](03-parameters.md) · [Motion](04-assembly-and-motion.md) · [Acceptance](06-acceptance.md)
 
 I tested copies of `cad/VerticalReversingWobbler.FCStd` from commit `c2021841d4111d7a45f0ccd97813630c38235501`. SHA-256 of the reviewed file is `C58C74910C2BD2C650D17706FAF29B4161F6C5AB76A8AB5969B2F18291738E38`. These are observations of that submission. Determine the causes and choose the repairs independently.
 
@@ -22,10 +22,10 @@ I tested copies of `cad/VerticalReversingWobbler.FCStd` from commit `c2021841d41
 
 | View | Start | During the same grab |
 | --- | --- | --- |
-| Wheel | [Before](../../brief/wheel-start.png) | [Pointer halfway around the wheel](../../brief/wheel-half-turn.png) |
-| Rear valve | [Before](../../brief/lever-start.png) | [Lever pulled off the pivot](../../brief/lever-pulled.png) |
+| Wheel | [Before](experiment-4/wheel-start.png) | [Pointer halfway around the wheel](experiment-4/wheel-half-turn.png) |
+| Rear valve | [Before](experiment-4/lever-start.png) | [Lever pulled off the pivot](experiment-4/lever-pulled.png) |
 
-[Selected mouse and pose measurements](../../brief/drag-samples.csv) are in event order for each test. Pointer angle describes the gesture. The valve angle describes the direction to the handle from the intended pivot. Check the centre displacement separately. The images show the viewport without the cursor.
+[Selected mouse and pose measurements](experiment-4/drag-samples.csv) are in event order for each test. Pointer angle describes the gesture. The valve angle describes the direction to the handle from the intended pivot. Check the centre displacement separately. The images show the viewport without the cursor.
 
 **Retest.** On the freshly reopened release, demonstrate a full wheel turn through both dead centres and reverse direction. Measure actual crank travel, 38 mm stroke, approximately ±11.537° rock, a stationary frame and shaft axis, and continued pin-to-bush alignment. The lever must remain independent. Drag it separately through both working positions and back. The disc must rotate about the stationary pivot while the crank train holds position. Use the evidence rules of acceptance F. Identify who or what drove the mouse. A placement change, animation or solver sweep cannot demonstrate native drag.
 
@@ -39,7 +39,7 @@ I tested copies of `cad/VerticalReversingWobbler.FCStd` from commit `c2021841d41
 
 **Observed.** On a separate nominal copy, changing `Params.CylinderBore` from 32 to 31 mm resized the bore, both registers, piston lands and installed seal outside diameter correctly. After save and reopen, the groove root and ring inside diameter both measured 27 mm. Both must remain 28 mm.
 
-**Retest.** Repeat that one edit and measure the actual mating surfaces. Maintain the Ø36 liner seat, Ø28 groove root and ring ID, 12 mm piston length, port offsets and bolt pitch. Confirm the Ø31 running surfaces, the installed ring and the Ø31.2 free seal specification under [03](../engineering-brief/03-parameters.md). Verify fit, motion, affected clearances and restoration of nominal dimensions.
+**Retest.** Repeat that one edit and measure the actual mating surfaces. Maintain the Ø36 liner seat, Ø28 groove root and ring ID, 12 mm piston length, port offsets and bolt pitch. Confirm the Ø31 running surfaces, the installed ring and the Ø31.2 free seal specification under [03](03-parameters.md). Verify fit, motion, affected clearances and restoration of nominal dimensions.
 
 ## What to preserve
 

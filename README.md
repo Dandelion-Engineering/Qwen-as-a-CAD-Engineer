@@ -17,7 +17,7 @@ Astra’s first model moved when we entered a crank angle. A follow-up added mou
 | Qwen’s assignment | What Qwen received |
 | --- | --- |
 | Build from the drawing | [J.A.M. de Waal’s metric drawings](https://www.modelesavapeur.com/telechargement7/elmer-36.pdf) |
-| Start over as the CAD engineer | [Astra’s engineering brief](prompts/engineering-brief/01-START-HERE.md) with dimensions, joints and tests |
+| Start over as the CAD engineer | [Astra’s engineering brief](prompts/with-astras-brief/Astra%20Handoff/01-START-HERE.md) with dimensions, joints and tests |
 | Diagnose and repair in a fresh session | The second build and [Astra’s four findings](brief/README.md) |
 
 [Read the prompts and task files for all three runs](prompts/README.md)

@@ -1,4 +1,4 @@
-> **Historical report from Qwen before the repair.** The independent review found that the wheel would not turn and two edits failed. [See the findings given to Qwen](07-repair-findings.md) or [return to the prompts](../README.md).
+> **Historical report from Qwen before the repair.** The independent review found that the wheel would not turn and two edits failed. [See the findings given to Qwen](../Astra%20Handoff/07-repair-findings.md) or [return to the prompts](../../README.md).
 
 # Vertical Reversing Wobbler - build & acceptance report
 
