@@ -1,0 +1,12 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.FCMacro text eol=lf
+*.txt text eol=lf
+*.FCStd binary
+*.gif binary
+*.png binary
+*.html -diff
+SHA256SUMS text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

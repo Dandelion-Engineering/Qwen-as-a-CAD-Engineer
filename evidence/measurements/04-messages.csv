@@ -1,0 +1,9 @@
+case,invalid_reference,attribute_error,redrawJointPlacements,Err_lines,Wrn_lines,constraint_removal_notices
+bore,0,0,0,0,0,16
+first,0,0,0,0,0,6
+paired,0,0,0,0,0,14
+rebuilt,0,0,0,0,0,14
+replay,0,0,0,0,0,14
+reverse,0,0,0,0,0,14
+root,0,0,0,0,0,14
+thick,0,0,0,0,0,16

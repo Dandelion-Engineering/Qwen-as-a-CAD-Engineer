@@ -1,0 +1,83 @@
+# SPDX-License-Identifier: MIT
+# Dandelion Engineering | Qwen as a CAD Engineer
+# Optional inspection aid for the three unchanged Qwen submissions.
+# Changes the current view. No drive, repair, document save or file write.
+from pathlib import Path
+from hashlib import sha256
+
+import FreeCAD as App
+import FreeCADGui as Gui
+
+
+def show_wobbler():
+    doc = App.ActiveDocument
+    if doc is None or not doc.FileName or not doc.getObject("Assembly"):
+        raise ValueError("First open a Qwen assembly from the models folder.")
+
+    versions = {
+        "eadfedf931b1c7d6b592dbb295103b14def53ccd13de91868eca118819d81340": 2,
+        "c58c74910c2bd2c650d17706faf29b4161f6c5ab76a8ab5969b2f18291738e38": 3,
+        "183e31bb8d235202b14a3d5412228412c241d50d74381a8accd0a7b7281e52bb": 4,
+    }
+    doc_path = Path(doc.FileName)
+    version = versions.get(sha256(doc_path.read_bytes()).hexdigest())
+    if not version:
+        raise ValueError("This helper expects a fresh copy of assembly 02, 03 or 04.")
+
+    # Only touch the linked bodies in 02 if they all belong to its folder.
+    if version == 2:
+        bodies = [obj.LinkedObject for obj in doc.Objects if obj.TypeId == "App::Link"]
+        if not bodies or any(
+            body is None or Path(body.Document.FileName).parent != doc_path.parent
+            for body in bodies
+        ):
+            raise ValueError("Extract all of folder 02 together, then reopen its assembly.")
+        for obj in doc.Objects:
+            if obj.TypeId in ("App::Part", "App::Link"):
+                obj.Visibility = True
+        for body in bodies:
+            body.Visibility = True
+            for feature in body.Group:
+                feature.Visibility = feature == body.Tip
+            body.Tip.Visibility = True
+
+    if version == 3:
+        # The original file lacked saved view settings. Show finished features.
+        for name in ("G_Base", "G_Frame", "G_Rotor", "G_Rocker", "G_Slide", "G_Reverser"):
+            group = doc.getObject(name)
+            group.Visibility = True
+            for obj in group.Group:
+                if obj.TypeId not in ("App::Part", "App::Link"):
+                    continue
+                obj.Visibility = True
+                part = obj.LinkedObject if obj.TypeId == "App::Link" else obj
+                names = {feature.Name for feature in part.Group}
+                for feature in part.Group:
+                    if feature.TypeId.startswith("Part::") and not any(
+                        parent.Name in names for parent in feature.InList
+                    ):
+                        feature.Visibility = True
+
+    if version in (2, 3):
+        for obj in doc.Objects:
+            if obj.TypeId in ("Assembly::JointGroup", "App::FeaturePython",
+                              "Sketcher::SketchObject", "App::Origin"):
+                obj.Visibility = False
+
+    if version == 4:
+        # Hide loose definitions only. Their installed copies remain in the engine.
+        for name in ["P05_Connector"] + ["H%d_Def" % n for n in range(1, 7)]:
+            doc.getObject(name).Visibility = False
+
+    doc.Assembly.Visibility = True
+    view = Gui.getDocument(doc.Name).activeView()
+    if version == 2:
+        # This assembly was built with its flywheel facing positive Y.
+        v = App.Vector
+        view.setCameraOrientation(App.Rotation(v(), v(0, 0, 1), v(0, 1, 0), "ZYX"), False)
+    else:
+        view.viewRight()
+    view.fitAll()
+
+
+show_wobbler()

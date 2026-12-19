@@ -1,0 +1,14 @@
+grab,event,pointer_deg,crank_deg,rocker_deg,piston_travel_from_start_mm,apparent_handle_deg,valve_center_displacement_mm
+wheel,MouseButtonPress,0,0,0,0,0,0
+wheel,MouseMove,90,0,0,0,0,0
+wheel,MouseMove,180,0,0,0,0,0
+wheel,MouseMove,270,0,0,0,0,0
+wheel,MouseMove,360,0,0,0,0,0
+wheel,MouseMove,380,0,0,0,0,0
+wheel,MouseButtonRelease,306,0,0,0,0,0
+lever,MouseButtonPress,0,0,0,0,0,0
+lever,MouseMove,45,0,0,0,44.200665,44.876372
+lever,MouseMove,0,0,0,0,-1.045086,1.094533
+lever,MouseMove,-45,0,0,0,-45.679426,46.899643
+lever,MouseMove,0,0,0,0,-1.045086,1.094533
+lever,MouseButtonRelease,0,0,0,0,-1.045086,1.094533

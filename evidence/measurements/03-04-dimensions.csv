@@ -1,0 +1,175 @@
+source,measurement,target,observed,difference,result
+overall,X (mm),150,150.0,0.0,OK
+overall,Y (mm),104,104.0,0.0,OK
+overall,Z (mm),203.5,203.5,0.0,OK
+P01,span X (mm),94,94.0,0.0,OK
+P01,span Y (mm),94,94.0,0.0,OK
+P01,span Z (mm),12,12.0,0.0,OK
+Base_Plate_z,mounting holes 1 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 1 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,mounting holes 2 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 2 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,mounting holes 3 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 3 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,mounting holes 4 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 4 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,mounting holes 5 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 5 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,mounting holes 6 diameter (mm),6,6.0,0.0,OK
+Base_Plate_z,mounting holes 6 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,opening R4 1 diameter (mm),8,8.0,0.0,OK
+Base_Plate_z,opening R4 1 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,opening R4 2 diameter (mm),8,8.0,0.0,OK
+Base_Plate_z,opening R4 2 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,opening R4 3 diameter (mm),8,8.0,0.0,OK
+Base_Plate_z,opening R4 3 centre error (mm),0,0.0,0.0,OK
+Base_Plate_z,opening R4 4 diameter (mm),8,8.0,0.0,OK
+Base_Plate_z,opening R4 4 centre error (mm),0,0.0,0.0,OK
+P02,span X (mm),25,25.0,0.0,OK
+P02,span Y (mm),64,64.0,0.0,OK
+P02,span Z (mm),162,162.0,0.0,OK
+Column_x,station 1 diameter (mm),22,22.0,0.0,OK
+Column_x,station 1 centre error (mm),0,0.0,0.0,OK
+Column_x,station 2 diameter (mm),38,38.0,0.0,OK
+Column_x,station 2 centre error (mm),0,0.0,0.0,OK
+Column_x,station 3 diameter (mm),19,19.0,0.0,OK
+Column_x,station 3 centre error (mm),0,0.0,0.0,OK
+Column_y,steam entry 1 diameter (mm),10,10.0,0.0,OK
+Column_y,steam entry 1 centre error (mm),0,0.0,0.0,OK
+Column_y,steam entry 2 diameter (mm),10,10.0,0.0,OK
+Column_y,steam entry 2 centre error (mm),0,0.0,0.0,OK
+P03,span X (mm),4,4.0,0.0,OK
+P03,span Y (mm),64,64.0,0.0,OK
+P03,span Z (mm),70,70.0,0.0,OK
+FacePlate_x,working ports 1 diameter (mm),4,4.0,0.0,OK
+FacePlate_x,working ports 1 centre error (mm),0,0.0,0.0,OK
+FacePlate_x,working ports 2 diameter (mm),4,4.0,0.0,OK
+FacePlate_x,working ports 2 centre error (mm),0,0.0,0.0,OK
+FacePlate_x,working ports 3 diameter (mm),4,4.0,0.0,OK
+FacePlate_x,working ports 3 centre error (mm),0,0.0,0.0,OK
+FacePlate_x,working ports 4 diameter (mm),4,4.0,0.0,OK
+FacePlate_x,working ports 4 centre error (mm),0,0.0,0.0,OK
+Brg_Housing,span X (mm),50,50.0,0.0,OK
+Brg_Housing,span Y (mm),33,33.0,0.0,OK
+Brg_Housing,span Z (mm),33,33.0,0.0,OK
+Brg_Bush_x,cylindrical face (mm),12,12.0,0.0,OK
+Brg_Bush_x,cylindrical face (mm),16,16.0,0.0,OK
+Con_Brass,span X (mm),10,10.0,0.0,OK
+Con_Brass,span Y (mm),20,20.0,0.0,OK
+Con_Brass,span Z (mm),10,10.0,0.0,OK
+Con_CopperTube,span X (mm),6,6.0,0.0,OK
+Con_CopperTube,span Y (mm),18,18.0,0.0,OK
+Con_CopperTube,span Z (mm),6,6.0,0.0,OK
+Piv_Body,span X (mm),57,57.0,0.0,OK
+Piv_Body,span Y (mm),24,24.0,0.0,OK
+Piv_Body,span Z (mm),24,24.0,0.0,OK
+Piv_Bush_x,cylindrical face (mm),9.5,9.5,0.0,OK
+Piv_Bush_x,cylindrical face (mm),12,12.0,0.0,OK
+P07,span X (mm),100,100.0,0.0,OK
+P07,span Y (mm),12,12.0,0.0,OK
+P07,span Z (mm),12,12.0,0.0,OK
+P08,span X (mm),25,25.0,0.0,OK
+P08,span Y (mm),76,76.0,0.0,OK
+P08,span Z (mm),76,76.0,0.0,OK
+Flywheel_x,through hole 1 diameter (mm),12,12.0,0.0,OK
+Flywheel_x,through hole 1 centre error (mm),0,0.0,0.0,OK
+Flywheel_x,through hole 2 diameter (mm),9.5,9.5,0.0,OK
+Flywheel_x,through hole 2 centre error (mm),0,0.0,0.0,OK
+Flywheel_x,through hole 3 diameter (mm),25,25.0,0.0,OK
+Flywheel_x,through hole 3 centre error (mm),0,1e-06,1e-06,OK
+Flywheel_x,through hole 4 diameter (mm),25,25.0,0.0,OK
+Flywheel_x,through hole 4 centre error (mm),0,0.0,0.0,OK
+Flywheel_x,through hole 5 diameter (mm),25,25.0,0.0,OK
+Flywheel_x,through hole 5 centre error (mm),0,1e-06,1e-06,OK
+Flywheel_x,through hole 6 diameter (mm),18,18.0,0.0,OK
+Flywheel_x,through hole 6 centre error (mm),0,4e-06,4e-06,OK
+Flywheel_x,through hole 7 diameter (mm),18,18.0,0.0,OK
+Flywheel_x,through hole 7 centre error (mm),0,4e-06,4e-06,OK
+P09,span X (mm),45,45.0,0.0,OK
+P09,span Y (mm),9.5,9.5,0.0,OK
+P09,span Z (mm),9.5,9.5,0.0,OK
+09,pin to bush engagement,16,16.0,0.0,OK
+P10,span X (mm),8,8.0,0.0,OK
+P10,span Y (mm),25,25.0,0.0,OK
+P10,span Z (mm),25,25.0,0.0,OK
+Cyl_Liner,span X (mm),36,36.0,0.0,OK
+Cyl_Liner,span Y (mm),36,36.0,0.0,OK
+Cyl_Liner,span Z (mm),57,57.0,0.0,OK
+Cyl_Liner_z,cylindrical face (mm),32,32.0,0.0,OK
+Cyl_Liner_x,near ports 1 diameter (mm),5,5.0,0.0,OK
+Cyl_Liner_x,near ports 1 centre error (mm),0,0.0,0.0,OK
+Cyl_Liner_x,near ports 2 diameter (mm),5,5.0,0.0,OK
+Cyl_Liner_x,near ports 2 centre error (mm),0,0.0,0.0,OK
+Cyl_Body_x,pivot seats 1 diameter (mm),9.5,9.5,0.0,OK
+Cyl_Body_x,pivot seats 1 centre error (mm),0,0.0,0.0,OK
+Cyl_Body_x,pivot seats 2 diameter (mm),8,8.0,0.0,OK
+Cyl_Body_x,pivot seats 2 centre error (mm),0,0.0,0.0,OK
+Cyl_Body_z,M5 seats,8,8,0,OK
+TopCover,span X (mm),49,49.0,0.0,OK
+TopCover,span Y (mm),49,49.0,0.0,OK
+TopCover,span Z (mm),6.5,6.5,0.0,OK
+TopCover_z,cylindrical face (mm),32,32.0,0.0,OK
+BotCover_z,cylindrical face (mm),32,32.0,0.0,OK
+BotCover_z,cylindrical face (mm),22,22.0,0.0,OK
+BotCover_z,cylindrical face (mm),16,16.0,0.0,OK
+BotCover_z,cylindrical face (mm),9,9.0,0.0,OK
+BotCover_z,cylindrical face (mm),5,5.0,0.0,OK
+BotBush_z,cylindrical face (mm),9,9.0,0.0,OK
+BotBush_z,cylindrical face (mm),6,6.0,0.0,OK
+Packnut_z,cylindrical face (mm),16,16.0,0.0,OK
+Packnut_z,cylindrical face (mm),6,6.0,0.0,OK
+Packnut,span X (mm),18,18.0,0.0,OK
+Packnut,span Z (mm),17,17.0,0.0,OK
+GuideLiner,span X (mm),26,26.0,0.0,OK
+GuideLiner,span Y (mm),26,26.0,0.0,OK
+GuideLiner,span Z (mm),89,89.0,0.0,OK
+GuideLiner_z,cylindrical face (mm),23,23.0,0.0,OK
+GuideLiner_z,cylindrical face (mm),26,26.0,0.0,OK
+P16,span X (mm),97,97.0,0.0,OK
+P16,span Y (mm),9.5,9.5,0.0,OK
+P16,span Z (mm),9.5,9.5,0.0,OK
+P17_PistonBronze,span X (mm),32,32.0,0.0,OK
+P17_PistonBronze,span Y (mm),32,32.0,0.0,OK
+P17_PistonBronze,span Z (mm),12,12.0,0.0,OK
+P17_PistonBronze_z,cylindrical face (mm),28,28.0,0.0,OK
+P17_PistonBronze_z,cylindrical face (mm),32,32.0,0.0,OK
+P17_SealRing,span X (mm),32,32.0,0.0,OK
+P17_SealRing,span Y (mm),32,32.0,0.0,OK
+P17_SealRing,span Z (mm),3,3.0,0.0,OK
+P18,span X (mm),6,6.0,0.0,OK
+P18,span Y (mm),6,6.0,0.0,OK
+P18,span Z (mm),93,93.0,0.0,OK
+P19_CrossheadSteel,span X (mm),16,16.0,0.0,OK
+P19_CrossheadSteel,span Y (mm),23,23.0,0.0,OK
+P19_CrossheadSteel,span Z (mm),26,26.0,0.0,OK
+P19_Bush_x,cylindrical face (mm),9.5,9.5,0.0,OK
+P19_Bush_x,cylindrical face (mm),12,12.0,0.0,OK
+P20_ReverserValveSolid_x,cylindrical face (mm),50,50.0,0.0,OK
+P20_ReverserValveSolid_x,cylindrical face (mm),19,19.0,0.0,OK
+P20_ReverserValveSolid_x,cylindrical face (mm),28,28.0,0.0,OK
+P20_ReverserValveSolid_x,cylindrical face (mm),36,36.0,0.0,OK
+P20,handle centre radius,60,60.0,0.0,OK
+P21,span X (mm),1,1.0,0.0,OK
+P21,span Y (mm),32,32.0,0.0,OK
+P21,span Z (mm),32,32.0,0.0,OK
+P22,span X (mm),16,16.0,0.0,OK
+P22,span Y (mm),23.5,23.5,0.0,OK
+P22,span Z (mm),23.5,23.5,0.0,OK
+P23,span X (mm),21.5,21.5,0.0,OK
+P23,span Y (mm),28,28.0,0.0,OK
+P23,span Z (mm),28,28.0,0.0,OK
+P24,span X (mm),1,1.0,0.0,OK
+P24,span Y (mm),22,22.0,0.0,OK
+P24,span Z (mm),22,22.0,0.0,OK
+P25,span X (mm),12,12.0,0.0,OK
+P25,span Y (mm),12.4,12.40004,4e-05,OK
+P25,span Z (mm),12.4,12.40004,4e-05,OK
+P26,span X (mm),16,16.0,0.0,OK
+P26,span Y (mm),17,17.0,0.0,OK
+P26,span Z (mm),17,17.0,0.0,OK
+H1,installed count,6,6,0,OK
+H2,installed count,1,1,0,OK
+H3,installed count,4,4,0,OK
+H4,installed count,8,8,0,OK
+H5,installed count,2,2,0,OK
+H6,installed count,1,1,0,OK

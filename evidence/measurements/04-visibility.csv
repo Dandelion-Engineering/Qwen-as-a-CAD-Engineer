@@ -1,0 +1,5 @@
+copy,sha256,local_true_count,Assembly,P05_Connector,H1_Def,H2_Def,H3_Def,H4_Def,H5_Def,H6_Def,camera_position,camera_height
+04 as supplied,183e31bb8d235202b14a3d5412228412c241d50d74381a8accd0a7b7281e52bb,104,false,true,true,true,true,true,true,true,0 0 1,4.1421356
+04 after 14 mm base test,7148a6615e4956b8e4bdf23e12ef31755034e5b125d3b0071c5c4904317cee2e,104,false,true,true,true,true,true,true,true,0 0 1,4.1421356
+04 after 31 mm bore test,8703fbd8d8c6dd03ad2f18dba05ecc6b13e9323e028d2938d9adf07bb3ec85b2,104,false,true,true,true,true,true,true,true,0 0 1,4.1421356
+04 rebuilt,8e1b639198094465b7ce8719601c4e2ca5a5b06fe749935a06530d25c098c8fb,104,false,true,true,true,true,true,true,true,0 0 1,4.1421356

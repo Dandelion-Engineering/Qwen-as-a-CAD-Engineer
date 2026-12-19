@@ -1,0 +1,6 @@
+*.FCBak
+*.FCStd[0-9]*
+*.FCStd~*
+__pycache__/
+.DS_Store
+Thumbs.db

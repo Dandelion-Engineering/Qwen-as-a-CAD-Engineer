@@ -1,0 +1,482 @@
+[
+  {
+    "name": "H1_Occ1.H1_Leaf",
+    "original": 98.96016858807852,
+    "rebuilt": 98.96016858807852,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H1_Occ2.H1_Leaf",
+    "original": 98.96016858807852,
+    "rebuilt": 98.96016858807852,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H1_Occ3.H1_Leaf",
+    "original": 98.96016858807849,
+    "rebuilt": 98.96016858807849,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H1_Occ4.H1_Leaf",
+    "original": 98.96016858807849,
+    "rebuilt": 98.96016858807849,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H1_Occ5.H1_Leaf",
+    "original": 98.96016858807849,
+    "rebuilt": 98.96016858807849,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H1_Occ6.H1_Leaf",
+    "original": 98.96016858807849,
+    "rebuilt": 98.96016858807849,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H2_Occ1.H2_Leaf",
+    "original": 81.68140899333464,
+    "rebuilt": 81.68140899333464,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H3_Occ1.H3_Leaf",
+    "original": 272.140463617216,
+    "rebuilt": 272.140463617216,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H3_Occ2.H3_Leaf",
+    "original": 272.140463617216,
+    "rebuilt": 272.140463617216,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H3_Occ3.H3_Leaf",
+    "original": 272.140463617216,
+    "rebuilt": 272.140463617216,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H3_Occ4.H3_Leaf",
+    "original": 272.140463617216,
+    "rebuilt": 272.140463617216,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ1.H4_Leaf",
+    "original": 326.72563597333846,
+    "rebuilt": 326.72563597333846,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ2.H4_Leaf",
+    "original": 326.72563597333846,
+    "rebuilt": 326.72563597333846,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ3.H4_Leaf",
+    "original": 326.72563597333857,
+    "rebuilt": 326.72563597333857,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ4.H4_Leaf",
+    "original": 326.72563597333857,
+    "rebuilt": 326.72563597333857,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ5.H4_Leaf",
+    "original": 326.72563597333846,
+    "rebuilt": 326.72563597333846,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ6.H4_Leaf",
+    "original": 326.72563597333846,
+    "rebuilt": 326.72563597333846,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ7.H4_Leaf",
+    "original": 326.7256359733385,
+    "rebuilt": 326.7256359733385,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H4_Occ8.H4_Leaf",
+    "original": 326.7256359733385,
+    "rebuilt": 326.7256359733385,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H5_Occ1.H5_Leaf",
+    "original": 819.9556825869358,
+    "rebuilt": 819.9556825869358,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H5_Occ2.H5_Leaf",
+    "original": 819.9556825869358,
+    "rebuilt": 819.9556825869358,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "H6_Occ1.H6_Leaf",
+    "original": 1164.9577940645572,
+    "rebuilt": 1164.9577940645572,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P01_BasePlate.Base_Plate",
+    "original": 80524.03552627693,
+    "rebuilt": 80524.03552627693,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P02_Column.Column",
+    "original": 189971.2759953053,
+    "rebuilt": 189971.2759953053,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P03_FacePlate.FacePlate",
+    "original": 15815.663887009707,
+    "rebuilt": 15815.663887009707,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P04_BearingPlate.Brg_Bush",
+    "original": 4384.008256766013,
+    "rebuilt": 4384.008256766013,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P04_BearingPlate.Brg_Housing",
+    "original": 12762.409751732393,
+    "rebuilt": 12762.409751732393,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P05_OccA.Con_Brass",
+    "original": 826.2388678941151,
+    "rebuilt": 826.2388678941151,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P05_OccA.Con_CopperTube",
+    "original": 155.50883635269494,
+    "rebuilt": 155.50883635269494,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P05_OccB.Con_Brass",
+    "original": 826.2388678941156,
+    "rebuilt": 826.2388678941156,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P05_OccB.Con_CopperTube",
+    "original": 155.50883635269474,
+    "rebuilt": 155.50883635269474,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P06_PivotBearing.Piv_Body",
+    "original": 9853.098795623559,
+    "rebuilt": 9853.098795623559,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P06_PivotBearing.Piv_Bush",
+    "original": 919.8092230895095,
+    "rebuilt": 919.8092230895095,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P07_Crankshaft.Shaft_Body",
+    "original": 11309.733552923257,
+    "rebuilt": 11309.733552923257,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P08_Flywheel.Flywheel",
+    "original": 59273.01764390118,
+    "rebuilt": 59273.01764390118,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P09_Crankpin.Pin_Body",
+    "original": 3189.698291097887,
+    "rebuilt": 3189.698291097887,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P10_Collar.Collar",
+    "original": 2941.0379542009537,
+    "rebuilt": 2941.0379542009537,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P11_Cylinder.Cyl_Body",
+    "original": 111760.97349330685,
+    "rebuilt": 111760.97349330685,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P11_Cylinder.Cyl_Face",
+    "original": 6565.735706028723,
+    "rebuilt": 6565.735706028723,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P11_Cylinder.Cyl_Liner",
+    "original": 12098.0592985794,
+    "rebuilt": 12098.0592985794,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P12_TopCover.TopCover",
+    "original": 12711.371578978496,
+    "rebuilt": 12711.371578978496,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P13_BottomCover.BotBush",
+    "original": 159.04312808798335,
+    "rebuilt": 159.04312808798335,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P13_BottomCover.BotCover",
+    "original": 14171.819463816048,
+    "rebuilt": 14171.819463816048,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P13_BottomCover.BotPacking",
+    "original": 691.1503837897545,
+    "rebuilt": 691.1503837897545,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P14_Packnut.Packnut",
+    "original": 3165.3933838564876,
+    "rebuilt": 3165.3933838564876,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P15_Guide.GuideBody",
+    "original": 11547.612360135312,
+    "rebuilt": 11547.612360135312,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P15_Guide.GuideLiner",
+    "original": 6633.783125438269,
+    "rebuilt": 6633.783125438269,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P16_PivotShaft.PivotShaft",
+    "original": 6504.471239716819,
+    "rebuilt": 6504.471239716819,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P17_Piston.P17_PistonBronze",
+    "original": 8849.866505162447,
+    "rebuilt": 8849.866505162447,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P17_Piston.P17_SealRing",
+    "original": 565.4866776461624,
+    "rebuilt": 565.4866776461624,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P18_Rod.P18_RodSolid",
+    "original": 2439.446695512474,
+    "rebuilt": 2439.446695512474,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P19_Crosshead.P19_Bush",
+    "original": 675.4424205218055,
+    "rebuilt": 675.4424205218055,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P19_Crosshead.P19_CrossheadSteel",
+    "original": 4150.191662028183,
+    "rebuilt": 4150.191662028183,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P20_ReverserValve.P20_ReverserValveSolid",
+    "original": 14394.20684864712,
+    "rebuilt": 14394.20684864712,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P21_Washer.P21_WasherSolid",
+    "original": 520.7189823325084,
+    "rebuilt": 520.7189823325084,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P22_Spring.P22_Spring_Sweep",
+    "original": 1060.982712850469,
+    "rebuilt": 1060.982712850469,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P23_LockingNut.P23_LockingNutSolid",
+    "original": 4699.822609770337,
+    "rebuilt": 4699.822609770337,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P24_Washer.P24_WasherSolid",
+    "original": 309.25052683774544,
+    "rebuilt": 309.25052683774544,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P25_Spring.P25_Spring_Sweep",
+    "original": 277.71598364787036,
+    "rebuilt": 277.71598364787036,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  },
+  {
+    "name": "P26_LockingNut.P26_LockingNutSolid",
+    "original": 1837.8317023500306,
+    "rebuilt": 1837.8317023500306,
+    "only_original": 0,
+    "only_rebuilt": 0,
+    "valid": true
+  }
+]
