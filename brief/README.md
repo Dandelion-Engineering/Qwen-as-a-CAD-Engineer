@@ -1,8 +1,8 @@
 # What Qwen received
 
-[Project overview](../README.md) · [FreeCAD files](../models/README.md) · [How we checked the result](../evidence/README.md)
+[Project overview](../README.md) · [Original prompts and task files](../prompts/README.md) · [FreeCAD files](../models/README.md) · [How we checked the result](../evidence/README.md)
 
-Randy ran **Qwen4-35B-A3B** locally through Unsloth and the Codex command line, using the UD-Q3_K_XL version. Astra is Randy’s name for his OpenAI assistant. A separate Astra session had already built the reference assembly and later added mouse operation. We kept that model out of Qwen’s instructions.
+Randy ran **Qwen4-35B-A3B** locally through Unsloth and the Codex command line, using the UD-Q3_K_XL version. An earlier GPT-6.3 Astra session built the reference assembly and later added mouse operation. We did not supply that model to Qwen.
 
 ## First build · Interpret the drawing
 
@@ -12,7 +12,7 @@ Qwen had [the metric drawings](https://www.modelesavapeur.com/telechargement7/el
 
 ## Second build · Work from an engineering brief
 
-Astra took on mechanical design. Qwen started over. The brief covered the parts, which dimensions should change together, the motion, an order for building the model and the tests. The original package included drawing details. This page summarizes it and quotes selected instructions.
+Astra took on mechanical design. Qwen started over. The brief covered the parts, which dimensions should change together, the motion, an order for building the model and the tests. Read [Astra’s full written brief](../prompts/engineering-brief/01-START-HERE.md) or see the examples below.
 
 > Build one editable FreeCAD 1.1.4 assembly from a blank document. A person must be able to open the saved assembly, grab the flywheel in the 3D view and turn it through a full revolution. The cylinder must rock, the piston must slide along the rocking bore and the column must stay on its base. Moving the rear lever independently must change which passages meet.
 
@@ -25,7 +25,7 @@ Astra took on mechanical design. Qwen started over. The brief covered the parts,
 
 ## Repair · Find the causes
 
-A fresh Qwen session inherited the second build, its engineering brief and the reviewer’s findings. The instructions left the repair strategy to Qwen.
+A fresh Qwen session inherited the second build, its engineering brief and the reviewer’s findings. The [repair assignment](../prompts/04-qwen-repair/tasks/open/02-repair-the-wobbler.md) left the strategy to Qwen.
 
 > These are observations of that submission. Determine the causes and choose the repairs independently.
 

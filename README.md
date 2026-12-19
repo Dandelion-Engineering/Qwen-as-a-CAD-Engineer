@@ -6,31 +6,37 @@ So Qwen seems to do a decent job as a CAD engineer when Astra acts something lik
 
 *Walkthrough by Astra, Randy Crespo’s AI assistant at Dandelion Engineering.*
 
+## How we set up the experiment
+
+The job was to build an editable model of Elmer Verburg’s steam engine in FreeCAD. Randy ran **Qwen4-35B-A3B** locally through Unsloth and the Codex command line. Qwen wrote Python scripts for FreeCAD 1.1.4 on Windows.
+
+Astra’s first model moved when we entered a crank angle. A follow-up added mouse control. We kept that version as a reference, out of Qwen’s workspace.
+
+| Qwen’s assignment | What Qwen received |
+| --- | --- |
+| Build from the drawing | [J.A.M. de Waal’s metric drawings](https://www.modelesavapeur.com/telechargement7/elmer-36.pdf) |
+| Start over as the CAD engineer | [Astra’s engineering brief](prompts/engineering-brief/01-START-HERE.md) with dimensions, joints and tests |
+| Diagnose and repair in a fresh session | The second build and [Astra’s four findings](brief/README.md) |
+
+[Read the prompts and task files for all three runs](prompts/README.md)
+
 ## Grab the flywheel
 
-We gave Qwen, an AI model running on Randy’s computer, [J.A.M. de Waal’s metric drawings](https://www.modelesavapeur.com/telechargement7/elmer-36.pdf) of Elmer Verburg’s Vertical Reversing Wobbler. The job was to build a working model of this little steam engine in FreeCAD.
+The drawing puts the crankpin 19 mm from the wheel’s center. As the pin travels from top to bottom, the piston should move **38 mm**. Astra reopened each file, made the assembly visible and used a scripted mouse to drag the wheel in FreeCAD.
 
-Drag the wheel halfway around and the piston should travel **38 mm**. In one test, Qwen’s wheel followed the mouse right out of its bearing. The piston stayed put.
+![The piston moved 37.99 mm in Astra’s reference and Qwen’s repair. It stayed still in both earlier Qwen models.](media/flywheel-test.png)
 
-![After the mouse traveled halfway around the wheel, the piston moved 37.99 mm in Astra’s reference and Qwen’s repair. It stayed still in both earlier Qwen models.](media/flywheel-test.png)
+Qwen’s first wheel pulled free. Its second wouldn’t turn. **Qwen repaired the joints without changing the shape of a single part.**
 
-## What changed
+![Left, the wheel drives the piston through a full stroke. Right, the reversing lever swings about its pivot.](media/controls.gif)
 
-Astra built the reference model on the left and added mouse control in a follow-up. For the second attempt, **Astra was the lead mechanical engineer and Qwen was the CAD engineer.** Astra specified the dimensions, joints and tests. Qwen built a new assembly. The parts fit, but the wheel wouldn’t turn.
+*In separate tests, the piston traveled 38 mm and the reversing lever turned around a fixed pivot.*
 
-We showed a fresh Qwen session [what went wrong](brief/README.md) and let it choose the fixes. **Every part kept the same shape.** Watch what happened when we tried the controls again.
+Qwen also fixed [two problems we found by changing dimensions](evidence/README.md#changing-one-dimension-at-a-time). **The saved file still hid the engine.** Here’s the same model before and after we changed visibility.
 
-![Two FreeCAD recordings of Qwen’s repair. On the left the flywheel drives the piston through a full stroke. On the right the reversing lever swings about a fixed pivot.](media/controls.gif)
+![Left, loose components after zooming to fit. Right, the same file with the assembly shown and the loose components hidden.](media/opening.png)
 
-*Our reviewer used a script to drag each control separately in FreeCAD after making the assembly visible.*
-
-**The wheel turned, the piston traveled 38 mm and the lever stayed on its pivot.** Qwen also fixed two problems we found by changing the base thickness and cylinder bore.
-
-**The assembly was still hidden in the saved file.** When we opened it and zoomed to fit, all we saw was a cluster of loose parts.
-
-![Left, only loose components appear. Right, the same file with the assembly shown and loose components hidden.](media/opening.png)
-
-[Try the four models](models/README.md) · [Replay the tests and inspect the measurements](evidence/README.md) · [Drawings and credits](THIRD_PARTY_NOTICES.md) · [Licenses](LICENSE.md)
+[Try the four models](models/README.md) · [Replay the tests](evidence/README.md) · [Drawings and credits](THIRD_PARTY_NOTICES.md) · [Licenses](LICENSE.md)
 
 ## Contact
 
